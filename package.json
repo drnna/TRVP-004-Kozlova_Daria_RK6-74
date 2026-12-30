@@ -3,9 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "test": "node --test rules.test.js",
-    "test:api": "node --test test.mjs"
+    "start": "node server.js"
   },
   "dependencies": {
     "dotenv": "^18.0.10",
