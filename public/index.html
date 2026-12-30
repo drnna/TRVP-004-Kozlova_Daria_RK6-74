@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Кадр · Касса</title
+  ><link rel="stylesheet" href="/index.css" />
+  <header>
+    <strong>КАДР</strong> <span>Кинотеатр</span>
+    <aside>● &nbsp; Кабинет кассира</aside>
+  </header>
+  <main>
+    <div class="row">
+      <h1>Сеансы и брони</h1>
+      <button id="add">＋ Новый сеанс</button>
+    </div>
+    <div class="grid">
+      <section>
+        <div class="row">
+          <h3>Расписание</h3>
+          <input type="date" id="day" aria-label="Дата" /><button
+            class="soft"
+            id="reset"
+          >
+            Все даты
+          </button>
+        </div>
+        <div id="list"></div>
+      </section>
+      <section id="detail"></section>
+    </div>
+    <footer id="rules"></footer>
+  </main>
+  <dialog id="modal">
+    <form id="form">
+      <h2 id="heading"></h2>
+      <div id="fields"></div>
+      <p role="alert" id="error"></p>
+      <div class="row">
+        <button type="button" class="soft" id="cancel">Отмена</button
+        ><button id="save">Сохранить</button>
+      </div>
+    </form>
+  </dialog>
+  <script type="module" src="/index.js"></script>
+</html>
