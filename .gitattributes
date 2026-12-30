@@ -1,0 +1,4 @@
+public/*.js linguist-vendored=false linguist-detectable=true
+public/*.css linguist-vendored=false linguist-detectable=true
+public/*.html linguist-vendored=false linguist-detectable=true
+*.command linguist-detectable=false
