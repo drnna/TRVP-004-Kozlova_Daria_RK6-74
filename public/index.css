@@ -260,13 +260,7 @@ strong:before {
   height: 29px;
   transform: rotate(-9deg);
   border-radius: 4px;
-  background:
-    repeating-linear-gradient(90deg, #102848 0 4px, transparent 4px 8px) center
-      3px/80% 3px no-repeat,
-    repeating-linear-gradient(90deg, #102848 0 4px, transparent 4px 8px) center
-      23px/80% 3px no-repeat,
-    linear-gradient(90deg, #102848, #102848) center/70% 11px no-repeat,
-    #80e2d9;
+  background: url("./images/film.svg") center/contain no-repeat;
 }
 aside {
   color: #c4e7ff;
