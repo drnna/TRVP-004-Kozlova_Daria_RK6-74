@@ -1,0 +1,9 @@
+node_modules/
+.local/
+.env
+.DS_Store
+.idea/
+.vscode/
+local-db.sh
+MySQL.command
+Проверка.command
